@@ -1,10 +1,10 @@
 {
-  "version": "1.1.8",
-  "released": "2026-11-24",
-  "download_url": "https://github.com/silkiepuff/ac-multitool/releases/download/v1.1.8/publish.zip",
-  "sha256": "318eb7da8f951014dd5bbe311c780662a98163c80f7c1111b7725a3bbc2c6834",
+  "version": "1.1.9",
+  "released": "2026-12-19",
+  "download_url": "https://github.com/silkiepuff/ac-multitool/releases/download/v1.1.9/publish.zip",
+  "sha256": "c37b7a64379438afc2d321fb3d9a1e37ee8263c8cb230e5246936f9e08e2cdb1",
   "changelog": [
-    "added respawner",
-    "refined flasher"
+    "added cursor lock for multi-monitor setups,",
+    "improved respawner reliability and added customizable delay"
   ]
 }
