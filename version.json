@@ -1,9 +1,9 @@
 {
-  "version": "1.1.10",
-  "released": "2026-12-22",
-  "download_url": "https://github.com/silkiepuff/ac-multitool/releases/download/v1.1.10/publish.zip",
-  "sha256": "13c3fb4d9d8a360a65bacd5e063b402cc21ed0943ba6c3df83567984c19d96a5",
+  "version": "1.1.11",
+  "released": "2026-12-24",
+  "download_url": "https://github.com/silkiepuff/ac-multitool/releases/download/v1.1.11/publish.zip",
+  "sha256": "d6afb2c32e49fa9f0a5a4476f7b9ec1ab05d4e54202991d4950f7886f5ddcf01",
   "changelog": [
-    "all flashers can now be set to 0 for infinite flashing, added flash on wasted option to respawner"
+    "added desync detection utility"
   ]
 }
