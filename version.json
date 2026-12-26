@@ -1,9 +1,10 @@
 {
-  "version": "1.1.11",
-  "released": "2026-12-24",
-  "download_url": "https://github.com/silkiepuff/ac-multitool/releases/download/v1.1.11/publish.zip",
-  "sha256": "d6afb2c32e49fa9f0a5a4476f7b9ec1ab05d4e54202991d4950f7886f5ddcf01",
+  "version": "1.1.12",
+  "released": "2026-12-26",
+  "download_url": "https://github.com/silkiepuff/ac-multitool/releases/download/v1.1.12/publish.zip",
+  "sha256": "ba6c67f5705ee4a27d0d1855d68d11d2903049b40b8fd95067e9bead71dfd1aa",
   "changelog": [
-    "added desync detection utility"
+    "added collider utility v1",
+    "improved respawner reliability"
   ]
 }

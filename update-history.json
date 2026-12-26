@@ -1,6 +1,14 @@
 {
   "updates": [
     {
+      "version": "1.1.12",
+      "released": "2026-12-26",
+      "changelog": [
+        "added collider utility v1",
+        "improved respawner reliability"
+      ]
+    },
+    {
       "version": "1.1.11",
       "released": "2026-12-24",
       "changelog": [
